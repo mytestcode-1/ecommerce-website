@@ -1,0 +1,4 @@
+Discount ID:sdfghjk
+Product ID:345678
+Discount Percentage:59%
+Valid Until:22-07-2026
