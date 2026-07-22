@@ -1,4 +1,5 @@
-README as u like
+README as per ur choice buddy
+>>>>>>> feature/documentation
 
 Project description
 Available features
