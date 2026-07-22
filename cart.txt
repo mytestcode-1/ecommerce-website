@@ -1,0 +1,5 @@
+Cart ID:456789
+User ID:olice
+Product ID:5432
+Quantity:5kg
+Total Price:2500
