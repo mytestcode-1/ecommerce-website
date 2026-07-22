@@ -1,0 +1,59 @@
+Product ID: 1
+Product Name:
+Category:
+Price:
+Stock:
+
+Product ID: 2
+Product Name:
+Category:
+Price:
+Stock:
+
+Product ID:3
+Product Name:
+Category:
+Price:
+Stock:
+
+Product ID:4
+Product Name:
+Category:
+Price:
+Stock:
+
+Product ID:5
+Product Name:
+Category:
+Price:
+Stock:
+
+Product ID:6
+Product Name:
+Category:
+Price:
+Stock:
+
+Product ID:7
+Product Name:
+Category:
+Price:
+Stock:
+
+Product ID:8
+Product Name:
+Category:
+Price:
+Stock:
+
+Product ID:
+Product Name:
+Category:
+Price:
+Stock:
+
+Product ID:
+Product Name:
+Category:
+Price:
+Stock:
