@@ -1,0 +1,5 @@
+Order ID: 657483920
+User ID:Chikki
+Products:rice, dal packs
+Order Date:19-07-2026
+Order Status:shipped
